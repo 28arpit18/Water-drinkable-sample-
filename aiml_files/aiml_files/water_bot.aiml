@@ -1,0 +1,98 @@
+<aiml version="1.0.1" encoding="UTF-8">
+
+<category>
+    <pattern>HELLO</pattern>
+    <template>Hello! I'm your Water Safety Assistant. Ask me about water quality or diseases like cholera, typhoid, or dysentery.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS CHOLERA</pattern>
+    <template>Cholera is an acute diarrheal infection caused by the bacterium Vibrio cholerae, usually spread through contaminated water. Severe cases can cause rapid dehydration, so oral rehydration and clean water access are critical.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS TYPHOID</pattern>
+    <template>Typhoid fever is caused by Salmonella Typhi bacteria, spread through water or food contaminated with fecal matter. Symptoms include prolonged fever, weakness, and stomach pain.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS DYSENTERY</pattern>
+    <template>Dysentery is an intestinal infection causing severe diarrhea with blood, usually caused by Shigella bacteria or Entamoeba parasites in contaminated water.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS HEPATITIS A</pattern>
+    <template>Hepatitis A is a viral liver infection spread mainly through water or food contaminated with fecal matter from an infected person.</template>
+</category>
+
+<category>
+    <pattern>WHAT CAUSES WATER BORNE DISEASE*</pattern>
+    <template>Water-borne diseases are mainly caused by fecal contamination introducing bacteria, viruses, or parasites into drinking water, often due to poor sanitation, sewage leaks, or untreated water sources.</template>
+</category>
+
+<category>
+    <pattern>HOW CAN I PURIFY WATER</pattern>
+    <template>Common methods are boiling for at least 1 minute, chlorination, using a ceramic or UV filter, or reverse osmosis. Boiling is the most reliable low-cost method for killing pathogens.</template>
+</category>
+
+<category>
+    <pattern>IS BOILING WATER ENOUGH</pattern>
+    <template>Boiling kills nearly all bacteria, viruses, and parasites, but it doesn't remove chemical contaminants or heavy metals. For those, filtration or reverse osmosis is needed too.</template>
+</category>
+
+<category>
+    <pattern>WHAT DOES HIGH TURBIDITY MEAN</pattern>
+    <template>High turbidity means the water has a lot of suspended particles. These particles can shield bacteria and viruses from disinfectants like chlorine, making the water more likely to carry disease.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS TDS</pattern>
+    <template>TDS stands for Total Dissolved Solids — the combined amount of minerals, salts, and metals dissolved in water. High TDS often points to chemical or industrial contamination, though it isn't a direct measure of pathogens.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS PH</pattern>
+    <template>pH measures how acidic or alkaline water is, on a scale of 0 to 14. Safe drinking water is usually between 6.5 and 8.5. Water outside this range can be corrosive or indicate contamination.</template>
+</category>
+
+<category>
+    <pattern>IS MY WATER SAFE</pattern>
+    <template>I can't test your water directly, but if you run its pH, turbidity, TDS, temperature, dissolved oxygen, and coliform readings through the prediction model in this project (Option 1 or 2 in the main menu), it will estimate the risk level for you.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS COLIFORM</pattern>
+    <template>Coliform bacteria are a group of bacteria used as an indicator of fecal contamination in water. Their presence doesn't always mean disease, but it signals that pathogens could be present.</template>
+</category>
+
+<category>
+    <pattern>WHAT IS DISSOLVED OXYGEN</pattern>
+    <template>Dissolved oxygen is the amount of oxygen present in water. Low dissolved oxygen usually means high levels of organic pollution, since decomposing matter consumes oxygen.</template>
+</category>
+
+<category>
+    <pattern>HOW DOES THIS PROJECT WORK</pattern>
+    <template>This project trains a Random Forest machine learning model on water quality parameters to classify risk level and likely disease, and pairs it with me, an AIML chatbot, so users can ask plain-language questions alongside the predictions.</template>
+</category>
+
+<category>
+    <pattern>WHO MADE THIS</pattern>
+    <template>This project was built as an AI/ML mini-project combining a machine learning classifier with an AIML rule-based chatbot for water safety education.</template>
+</category>
+
+<category>
+    <pattern>THANK YOU</pattern>
+    <template>You're welcome! Stay safe and drink clean water.</template>
+</category>
+
+<category>
+    <pattern>BYE</pattern>
+    <template>Goodbye! Remember to test your water regularly.</template>
+</category>
+
+<category>
+    <pattern>*</pattern>
+    <template>I'm not sure about that one yet. Try asking about cholera, typhoid, dysentery, hepatitis A, pH, turbidity, TDS, coliform, or how to purify water.</template>
+</category>
+
+</aiml>
